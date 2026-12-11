@@ -1,0 +1,7 @@
+File '../src/grade.cpp'
+Lines executed:100.00% of 19
+Branches executed:100.00% of 40
+Taken at least once:82.50% of 40
+Calls executed:77.78% of 27
+Creating 'grade.cpp.gcov'
+

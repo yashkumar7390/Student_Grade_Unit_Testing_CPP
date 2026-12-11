@@ -1,0 +1,11 @@
+name: C++ unit tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y libboost-test-dev
+      - run: g++ -std=c++17 -Wall -Wextra -pedantic main.cpp src/grade.cpp -o grade_demo
+      - run: g++ -std=c++17 -Wall -Wextra -pedantic tests/test_grade.cpp src/grade.cpp -o unit_tests
+      - run: ./unit_tests --report_level=detailed

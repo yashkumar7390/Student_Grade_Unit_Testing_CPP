@@ -1,0 +1,51 @@
+Running 15 test cases...
+
+Test module "StudentGradeTests" has passed with:
+  15 test cases out of 15 passed
+  42 assertions out of 42 passed
+
+  Test case "normal_grades" has passed with:
+    6 assertions out of 6 passed
+
+  Test case "exact_boundaries" has passed with:
+    5 assertions out of 5 passed
+
+  Test case "just_below_boundaries" has passed with:
+    5 assertions out of 5 passed
+
+  Test case "minimum_and_maximum" has passed with:
+    2 assertions out of 2 passed
+
+  Test case "negative_marks" has passed with:
+    1 assertion out of 1 passed
+
+  Test case "above_maximum" has passed with:
+    1 assertion out of 1 passed
+
+  Test case "nonfinite_marks" has passed with:
+    3 assertions out of 3 passed
+
+  Test case "pass_boundary" has passed with:
+    2 assertions out of 2 passed
+
+  Test case "invalid_pass_input" has passed with:
+    1 assertion out of 1 passed
+
+  Test case "mixed_summary" has passed with:
+    3 assertions out of 3 passed
+
+  Test case "empty_summary" has passed with:
+    3 assertions out of 3 passed
+
+  Test case "single_student" has passed with:
+    3 assertions out of 3 passed
+
+  Test case "all_pass" has passed with:
+    3 assertions out of 3 passed
+
+  Test case "all_fail" has passed with:
+    3 assertions out of 3 passed
+
+  Test case "invalid_summary" has passed with:
+    1 assertion out of 1 passed
+
