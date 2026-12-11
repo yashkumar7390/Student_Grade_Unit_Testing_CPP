@@ -43,7 +43,7 @@ g++ -std=c++17 tests/test_grade.cpp src/grade.cpp -o unit_tests
 See [TEST_REPORT.md](TEST_REPORT.md) and [TEST_RESULTS.txt](TEST_RESULTS.txt). GitHub Actions automatically runs the tests on pushes and pull requests.
 
 ## Repository link
-Replace this line with the actual GitHub repository URL before submission.
+https://github.com/yashkumar7390/Student_Grade_Unit_Testing_CPP.git
 
 ## Project layout
 - `src/grade.hpp`, `src/grade.cpp`: reusable business logic
